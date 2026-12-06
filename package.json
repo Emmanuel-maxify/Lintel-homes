@@ -1,0 +1,22 @@
+{
+  "name": "lintel-homes",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:prod": "CLEAN_URLS=1 node build.mjs",
+    "preview": "npx serve dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-icons": "^5.7.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "^1.55.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
